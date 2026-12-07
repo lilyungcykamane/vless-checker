@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "window_size": 96,
-  "updated_at": "2026-12-07T00:22:56Z",
+  "updated_at": "2026-12-07T13:46:23Z",
   "items": {
     "dd77e0fa989514bd": {
       "endpoint": "209.200.246.148:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-11-16T23:12:42Z",
@@ -255,14 +255,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 363.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
     "78b27f67b1bd442f": {
       "endpoint": "45.90.59.15:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-27T12:40:57Z",
       "last_status": "ok",
       "history": [
@@ -505,16 +510,21 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 685.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 616.3
         }
       ]
     },
     "0d1d11355f5de576": {
       "endpoint": "46.28.71.247:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": "2026-11-29T17:57:57Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-11-16T23:12:42Z",
@@ -755,16 +765,21 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1059.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
     "d19839eada33adee": {
       "endpoint": "145.223.68.58:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": "2026-12-04T15:00:48Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-11-16T23:12:42Z",
@@ -1010,14 +1025,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1207.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
     "b0534f96a649442b": {
       "endpoint": "83.147.18.3:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-05T18:10:00Z",
       "last_status": "ok",
       "history": [
@@ -1255,14 +1275,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 637.7
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 512.6
         }
       ]
     },
     "09f5da158969a776": {
       "endpoint": "85.90.197.220:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-30T13:56:10Z",
       "last_status": "ok",
       "history": [
@@ -1505,14 +1530,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 4782.4
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 8511.9
         }
       ]
     },
     "022183f512ebb69d": {
       "endpoint": "82.118.16.187:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-04T22:35:54Z",
       "last_status": "ok",
       "history": [
@@ -1755,14 +1785,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 718.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 729.6
         }
       ]
     },
     "536f6d77dede31ef": {
       "endpoint": "195.123.213.28:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-04T15:00:48Z",
       "last_status": "ok",
       "history": [
@@ -2005,14 +2040,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 727.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 11011.4
         }
       ]
     },
     "9e0346a68fd4b41e": {
       "endpoint": "51.158.206.34:23576",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -2260,6 +2300,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 620.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 514.1
         }
       ]
     },
@@ -2881,8 +2926,8 @@
     "6056ef82b219d474": {
       "endpoint": "51.158.206.26:23576",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -3130,6 +3175,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 672.4
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 540.1
         }
       ]
     },
@@ -3751,8 +3801,8 @@
     "ce5ce0d3ba493b73": {
       "endpoint": "87.199.205.28:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -4000,14 +4050,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 637.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 860.3
         }
       ]
     },
     "018412ff05c70539": {
       "endpoint": "82.118.22.161:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -4225,14 +4280,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 721.7
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 4363.8
         }
       ]
     },
     "d097184047d36706": {
       "endpoint": "150.251.113.34:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-25T19:24:15Z",
       "last_status": "ok",
       "history": [
@@ -4480,14 +4540,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 848.7
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 4492.7
         }
       ]
     },
     "fe0afe481e39b39a": {
       "endpoint": "46.28.67.55:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-24T23:57:30Z",
       "last_status": "ok",
       "history": [
@@ -4730,14 +4795,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 864.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 748.7
         }
       ]
     },
     "0dc735e861832435": {
       "endpoint": "2.24.124.64:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -4985,14 +5055,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 378.6
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1339.8
         }
       ]
     },
     "220ebab0770ebc97": {
       "endpoint": "47.253.226.114:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -5235,6 +5310,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 319.2
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 176.4
         }
       ]
     },
@@ -5446,8 +5526,8 @@
     "37c91e56bf3c1086": {
       "endpoint": "195.211.98.43:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-23T13:05:11Z",
       "last_status": "ok",
       "history": [
@@ -5695,6 +5775,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 214.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 3206.8
         }
       ]
     },
@@ -5906,8 +5991,8 @@
     "34dbb79fe74e0f91": {
       "endpoint": "195.123.240.65:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-28T17:38:39Z",
       "last_status": "ok",
       "history": [
@@ -6150,6 +6235,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 4639.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 4937.1
         }
       ]
     },
@@ -6761,8 +6851,8 @@
     "c4d1a0f03c9ed107": {
       "endpoint": "15.204.97.219:23576",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -6995,6 +7085,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 51.4
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 166.1
         }
       ]
     },
@@ -7191,8 +7286,8 @@
     "84cedd1b722f4295": {
       "endpoint": "47.251.108.158:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-11-27T01:48:20Z",
       "last_status": "ok",
       "history": [
@@ -7430,6 +7525,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 7223.0
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 7856.3
         }
       ]
     },
@@ -8671,8 +8771,8 @@
     "354212b8de33b8fb": {
       "endpoint": "168.113.187.116:443",
       "first_seen_at": "2026-11-24T13:55:34Z",
-      "last_seen_at": "2026-12-02T02:56:25Z",
-      "last_success_at": "2026-12-02T02:56:25Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-01T05:54:43Z",
       "last_status": "ok",
       "history": [
@@ -8690,6 +8790,11 @@
           "ts": "2026-12-02T02:56:25Z",
           "ok": true,
           "latency_ms": 615.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 878.8
         }
       ]
     },
@@ -9926,9 +10031,9 @@
     "68fbf0253518746a": {
       "endpoint": "138.16.160.132:443",
       "first_seen_at": "2026-11-26T03:38:57Z",
-      "last_seen_at": "2026-12-05T18:10:00Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-03T02:36:13Z",
-      "last_failure_at": "2026-12-05T18:10:00Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -9948,6 +10053,11 @@
         },
         {
           "ts": "2026-12-05T18:10:00Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -10083,56 +10193,6 @@
         }
       ]
     },
-    "7c2cc99459fe5953": {
-      "endpoint": "188.225.77.71:443",
-      "first_seen_at": "2026-11-27T12:40:57Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-29T17:57:57Z",
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "tls_handshake",
-      "history": [
-        {
-          "ts": "2026-11-27T12:40:57Z",
-          "ok": true,
-          "latency_ms": 978.2
-        },
-        {
-          "ts": "2026-11-27T23:31:53Z",
-          "ok": true,
-          "latency_ms": 5958.4
-        },
-        {
-          "ts": "2026-11-28T07:59:23Z",
-          "ok": true,
-          "latency_ms": 903.1
-        },
-        {
-          "ts": "2026-11-28T17:38:39Z",
-          "ok": true,
-          "latency_ms": 6054.7
-        },
-        {
-          "ts": "2026-11-28T23:45:03Z",
-          "ok": true,
-          "latency_ms": 892.5
-        },
-        {
-          "ts": "2026-11-29T07:40:00Z",
-          "ok": false,
-          "reason": "timeout"
-        },
-        {
-          "ts": "2026-11-29T17:57:57Z",
-          "ok": true,
-          "latency_ms": 2140.9
-        },
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "tls_handshake"
-        }
-      ]
-    },
     "7a119f814d4fbfc7": {
       "endpoint": "r1.pythonmakemigreat.wiki:8443",
       "first_seen_at": "2026-11-27T12:40:57Z",
@@ -10230,36 +10290,6 @@
           "ts": "2026-12-01T05:54:43Z",
           "ok": true,
           "latency_ms": 867.0
-        }
-      ]
-    },
-    "c73d329ea0bb9f4f": {
-      "endpoint": "151.236.114.141:6443",
-      "first_seen_at": "2026-11-28T23:45:03Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": "2026-11-29T17:57:57Z",
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-28T23:45:03Z",
-          "ok": true,
-          "latency_ms": 1028.4
-        },
-        {
-          "ts": "2026-11-29T07:40:00Z",
-          "ok": false,
-          "reason": "timeout"
-        },
-        {
-          "ts": "2026-11-29T17:57:57Z",
-          "ok": false,
-          "reason": "timeout"
-        },
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1689.2
         }
       ]
     },
@@ -10373,26 +10403,6 @@
         }
       ]
     },
-    "3c687259fe5ba68c": {
-      "endpoint": "one.alpheratzz.org:8443",
-      "first_seen_at": "2026-11-29T07:40:00Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": "2026-11-29T07:40:00Z",
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-29T07:40:00Z",
-          "ok": false,
-          "reason": "tls_handshake"
-        },
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 897.2
-        }
-      ]
-    },
     "1b58fb0bfdf2c1f5": {
       "endpoint": "r9.pythonmakemigreat.wiki:8443",
       "first_seen_at": "2026-11-29T17:57:57Z",
@@ -10423,111 +10433,6 @@
         }
       ]
     },
-    "5bc9dfb1f83f79f9": {
-      "endpoint": "46.254.18.157:4443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1631.8
-        }
-      ]
-    },
-    "c494945f302795f6": {
-      "endpoint": "81.94.148.181:5443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 784.8
-        }
-      ]
-    },
-    "cd846baf9d1d2860": {
-      "endpoint": "78.159.245.109:5443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 712.7
-        }
-      ]
-    },
-    "0a54e9fa8daee2b9": {
-      "endpoint": "78.159.245.46:5443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 702.2
-        }
-      ]
-    },
-    "5f0a113f42d9093a": {
-      "endpoint": "81.94.148.242:5443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 884.1
-        }
-      ]
-    },
-    "27daaa093d88739d": {
-      "endpoint": "78.159.245.192:5443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 755.6
-        }
-      ]
-    },
-    "5d4966a2f75522bc": {
-      "endpoint": "81.94.148.6:5443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 756.3
-        }
-      ]
-    },
     "86abb4edfe4f339a": {
       "endpoint": "188.225.76.103:443",
       "first_seen_at": "2026-11-30T00:26:41Z",
@@ -10545,231 +10450,6 @@
           "ts": "2026-11-30T13:56:10Z",
           "ok": true,
           "latency_ms": 4300.0
-        }
-      ]
-    },
-    "b5981ed16c0c4e4f": {
-      "endpoint": "46.243.235.205:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 692.7
-        }
-      ]
-    },
-    "28536556ac67d5e5": {
-      "endpoint": "46.243.233.68:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 694.8
-        }
-      ]
-    },
-    "4dc5556d143b0be8": {
-      "endpoint": "46.243.233.92:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 686.8
-        }
-      ]
-    },
-    "e0e4885f294d1477": {
-      "endpoint": "46.243.234.172:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 731.3
-        }
-      ]
-    },
-    "5b4caa4cf0257d6e": {
-      "endpoint": "46.243.235.172:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1153.2
-        }
-      ]
-    },
-    "c837cb582fe9d1d3": {
-      "endpoint": "78.159.250.249:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 756.7
-        }
-      ]
-    },
-    "16f31bc7fa8b889f": {
-      "endpoint": "46.243.234.91:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 707.7
-        }
-      ]
-    },
-    "2ad55ecf5a043f13": {
-      "endpoint": "46.243.234.85:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 692.4
-        }
-      ]
-    },
-    "12e21c9f7e2475cd": {
-      "endpoint": "46.243.234.167:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 727.4
-        }
-      ]
-    },
-    "376f978dcbf52e06": {
-      "endpoint": "188.225.72.240:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1141.1
-        }
-      ]
-    },
-    "e2faddb727382b24": {
-      "endpoint": "188.225.83.89:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "tls_handshake",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "tls_handshake"
-        }
-      ]
-    },
-    "283c870872907833": {
-      "endpoint": "91.218.231.130:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 840.1
-        }
-      ]
-    },
-    "f6b7ccfe64cb58bb": {
-      "endpoint": "188.225.78.86:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 845.9
-        }
-      ]
-    },
-    "1dbe3bc80227d126": {
-      "endpoint": "82.202.182.12:5269",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 712.7
-        }
-      ]
-    },
-    "e3b1a4aa30fbafe5": {
-      "endpoint": "yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
         }
       ]
     },
@@ -10793,21 +10473,6 @@
         }
       ]
     },
-    "ebde5629e7eed6a8": {
-      "endpoint": "45.93.201.119:12445",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1129.1
-        }
-      ]
-    },
     "55707bf3aa51b878": {
       "endpoint": "213.183.45.22:8565",
       "first_seen_at": "2026-11-30T00:26:41Z",
@@ -10825,66 +10490,6 @@
           "ts": "2026-12-01T05:54:43Z",
           "ok": true,
           "latency_ms": 870.6
-        }
-      ]
-    },
-    "a57d29ace85acd25": {
-      "endpoint": "82.202.182.12:5269",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 715.9
-        }
-      ]
-    },
-    "3597783efe05684a": {
-      "endpoint": "82.202.182.12:5269",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 711.5
-        }
-      ]
-    },
-    "7e727e32aceea6ca": {
-      "endpoint": "82.202.182.32:5269",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 716.0
-        }
-      ]
-    },
-    "26fc158eefa16799": {
-      "endpoint": "82.202.182.32:5269",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 740.4
         }
       ]
     },
@@ -10993,381 +10598,6 @@
         }
       ]
     },
-    "42f7a59748e36037": {
-      "endpoint": "45.67.215.178:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 383.6
-        }
-      ]
-    },
-    "98ddf74a4af6cb5d": {
-      "endpoint": "45.67.215.178:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 483.3
-        }
-      ]
-    },
-    "d2bbc449c8aec43c": {
-      "endpoint": "45.67.215.204:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 671.9
-        }
-      ]
-    },
-    "9f0a531f32ae4ee8": {
-      "endpoint": "45.67.215.204:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 608.5
-        }
-      ]
-    },
-    "b4d5f8992d64e345": {
-      "endpoint": "5.42.102.98:2083",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 799.4
-        }
-      ]
-    },
-    "47dbdce4256e31ed": {
-      "endpoint": "168.113.142.192:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1046.0
-        }
-      ]
-    },
-    "718083f4fcd5678a": {
-      "endpoint": "201.51.2.188:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 854.1
-        }
-      ]
-    },
-    "bec9ee9cad80fefa": {
-      "endpoint": "5.129.253.99:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 888.9
-        }
-      ]
-    },
-    "f80ac3745d725ff9": {
-      "endpoint": "72.56.1.44:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 885.6
-        }
-      ]
-    },
-    "ec8164eb4846e896": {
-      "endpoint": "72.56.238.135:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 891.4
-        }
-      ]
-    },
-    "f3e2171689d5b1a3": {
-      "endpoint": "72.56.238.135:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 881.0
-        }
-      ]
-    },
-    "116e109dc28f67a9": {
-      "endpoint": "alderbloom.gerqix.online:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 964.5
-        }
-      ]
-    },
-    "b1216297b7a5dcaf": {
-      "endpoint": "copperplate.gerqix.online:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 960.7
-        }
-      ]
-    },
-    "ab87495a8a905be7": {
-      "endpoint": "larkspur.gerqix.online:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1009.5
-        }
-      ]
-    },
-    "643ea730052f5f92": {
-      "endpoint": "pigment.merlano.monster:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 927.5
-        }
-      ]
-    },
-    "617030ff9eebef0d": {
-      "endpoint": "prairie.moltex.click:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 920.2
-        }
-      ]
-    },
-    "fd39126439936c3a": {
-      "endpoint": "riverside.elvano.website:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 826.3
-        }
-      ]
-    },
-    "04ac6c5348af692e": {
-      "endpoint": "stonecrop.merlano.monster:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1190.8
-        }
-      ]
-    },
-    "d6af8fc166f2b864": {
-      "endpoint": "stonecrop.merlano.monster:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1182.0
-        }
-      ]
-    },
-    "45364477ff82a836": {
-      "endpoint": "sunfield.moltex.click:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 909.9
-        }
-      ]
-    },
-    "c181b1985dba8895": {
-      "endpoint": "windflower.elvano.website:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1014.8
-        }
-      ]
-    },
-    "f98276d1a92ed52b": {
-      "endpoint": "sedge.filnex.baby:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1144.6
-        }
-      ]
-    },
-    "c51fa33e814515ab": {
-      "endpoint": "waterlily.moltex.click:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 1020.2
-        }
-      ]
-    },
-    "02428fb48846ac0e": {
-      "endpoint": "5.42.102.98:2087",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 815.6
-        }
-      ]
-    },
-    "9b5f9b3425780870": {
-      "endpoint": "176.108.253.210:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
     "40824a69881650cd": {
       "endpoint": "168.113.143.31:443",
       "first_seen_at": "2026-11-30T00:26:41Z",
@@ -11418,36 +10648,6 @@
         }
       ]
     },
-    "10317924e4025a6c": {
-      "endpoint": "45.67.215.204:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 804.8
-        }
-      ]
-    },
-    "6e975a0bed8281ed": {
-      "endpoint": "136.234.10.229:52006",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
     "1bc632a704ebc5c6": {
       "endpoint": "186.246.8.13:443",
       "first_seen_at": "2026-11-30T00:26:41Z",
@@ -11483,36 +10683,6 @@
         },
         {
           "ts": "2026-11-30T13:56:10Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
-    "591d0cee2ea7b03c": {
-      "endpoint": "136.234.10.229:52006",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
-    "b90148094898d041": {
-      "endpoint": "136.234.10.229:52006",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -11578,66 +10748,6 @@
         }
       ]
     },
-    "88ae06c751cd4268": {
-      "endpoint": "nl.alpheratzz.org:8443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 734.5
-        }
-      ]
-    },
-    "77c53cf4975dee36": {
-      "endpoint": "66.90.91.123:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
-    "488641c508306036": {
-      "endpoint": "66.90.91.123:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
-    "2bb972d8c73bfa34": {
-      "endpoint": "103.24.207.45:444",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
     "0406848f31932fd7": {
       "endpoint": "app-ss-95.deep-aispb-analytics.com:443",
       "first_seen_at": "2026-11-30T00:26:41Z",
@@ -11658,21 +10768,6 @@
         },
         {
           "ts": "2026-12-02T02:56:25Z",
-          "ok": false,
-          "reason": "timeout"
-        }
-      ]
-    },
-    "bba3ceb0d15d4a97": {
-      "endpoint": "217.19.123.47:443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": null,
-      "last_failure_at": "2026-11-30T00:26:41Z",
-      "last_status": "timeout",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -11750,51 +10845,6 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 4823.8
-        }
-      ]
-    },
-    "f40678bae5ed0753": {
-      "endpoint": "cd11m.clonodes.top:6443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 959.2
-        }
-      ]
-    },
-    "0602f00afff564f4": {
-      "endpoint": "cd11m.clonodes.top:6443",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 900.4
-        }
-      ]
-    },
-    "969eb52f969886ee": {
-      "endpoint": "assets.fernstatic.com:8446",
-      "first_seen_at": "2026-11-30T00:26:41Z",
-      "last_seen_at": "2026-11-30T00:26:41Z",
-      "last_success_at": "2026-11-30T00:26:41Z",
-      "last_failure_at": null,
-      "last_status": "ok",
-      "history": [
-        {
-          "ts": "2026-11-30T00:26:41Z",
-          "ok": true,
-          "latency_ms": 592.4
         }
       ]
     },
@@ -12951,15 +12001,20 @@
     "e4b4c177d778d9de": {
       "endpoint": "72.56.243.30:25566",
       "first_seen_at": "2026-12-01T05:54:43Z",
-      "last_seen_at": "2026-12-01T05:54:43Z",
-      "last_success_at": null,
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-01T05:54:43Z",
-      "last_status": "tls_handshake",
+      "last_status": "ok",
       "history": [
         {
           "ts": "2026-12-01T05:54:43Z",
           "ok": false,
           "reason": "tls_handshake"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 861.7
         }
       ]
     },
@@ -13621,9 +12676,9 @@
     "b05c45fc2eaa285c": {
       "endpoint": "138.16.185.27:443",
       "first_seen_at": "2026-12-01T05:54:43Z",
-      "last_seen_at": "2026-12-04T15:00:48Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-03T02:36:13Z",
-      "last_failure_at": "2026-12-04T15:00:48Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -13648,6 +12703,11 @@
         },
         {
           "ts": "2026-12-04T15:00:48Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -14651,9 +13711,9 @@
     "56047cd0362fe81f": {
       "endpoint": "138.16.185.27:443",
       "first_seen_at": "2026-12-02T02:56:25Z",
-      "last_seen_at": "2026-12-04T15:00:48Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-03T02:36:13Z",
-      "last_failure_at": "2026-12-04T15:00:48Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -14673,6 +13733,11 @@
         },
         {
           "ts": "2026-12-04T15:00:48Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -15331,8 +14396,8 @@
     "c6dca7a8c98dc299": {
       "endpoint": "a58n97qm.newdomain.pro:443",
       "first_seen_at": "2026-12-03T02:36:13Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-04T04:31:58Z",
       "last_status": "ok",
       "history": [
@@ -15350,6 +14415,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 944.0
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 944.3
         }
       ]
     },
@@ -16566,10 +15636,10 @@
     "acb09ae70d0f1e81": {
       "endpoint": "136.234.36.211:443",
       "first_seen_at": "2026-12-04T04:31:58Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": "2026-12-06T17:59:21Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-04T04:31:58Z",
@@ -16605,6 +15675,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 821.2
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
@@ -16801,8 +15876,8 @@
     "a374f614bc10ab69": {
       "endpoint": "46.149.68.20:8457",
       "first_seen_at": "2026-12-04T04:31:58Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-04T04:31:58Z",
       "last_status": "ok",
       "history": [
@@ -16850,6 +15925,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 903.3
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1150.7
         }
       ]
     },
@@ -16871,8 +15951,8 @@
     "5728fd0407e22b9b": {
       "endpoint": "a58n97qm.newdomain.pro:443",
       "first_seen_at": "2026-12-04T04:31:58Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-04T04:31:58Z",
       "last_status": "ok",
       "history": [
@@ -16885,6 +15965,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 901.0
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 947.2
         }
       ]
     },
@@ -17701,10 +16786,10 @@
     "c41fe56bae521a23": {
       "endpoint": "web.belka.tv:443",
       "first_seen_at": "2026-12-04T04:31:58Z",
-      "last_seen_at": "2026-12-06T07:48:27Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-06T07:48:27Z",
-      "last_failure_at": "2026-12-04T04:31:58Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-04T04:31:58Z",
@@ -17720,6 +16805,11 @@
           "ts": "2026-12-06T07:48:27Z",
           "ok": true,
           "latency_ms": 664.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -18106,10 +17196,10 @@
     "d74f412b5a70eb29": {
       "endpoint": "188.225.76.62:443",
       "first_seen_at": "2026-12-04T15:00:48Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": "2026-12-06T17:59:21Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-04T15:00:48Z",
@@ -18145,6 +17235,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 900.3
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
@@ -18236,30 +17331,40 @@
     "3904cc6fbf5706a8": {
       "endpoint": "37.252.23.227:25566",
       "first_seen_at": "2026-12-04T15:00:48Z",
-      "last_seen_at": "2026-12-04T15:00:48Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-04T15:00:48Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-04T15:00:48Z",
           "ok": true,
           "latency_ms": 824.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "73ceefcb9ce81713": {
       "endpoint": "37.252.23.227:25566",
       "first_seen_at": "2026-12-04T15:00:48Z",
-      "last_seen_at": "2026-12-04T15:00:48Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-04T15:00:48Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-04T15:00:48Z",
           "ok": true,
           "latency_ms": 833.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -18481,9 +17586,9 @@
     "65b5c36fd0f2f3f2": {
       "endpoint": "195.10.205.225:8503",
       "first_seen_at": "2026-12-04T15:00:48Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -18523,6 +17628,11 @@
         },
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -19236,8 +18346,8 @@
     "d3bc61e3d511795f": {
       "endpoint": "ru-nltw1.wemakecode.ru:443",
       "first_seen_at": "2026-12-04T22:35:54Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -19270,6 +18380,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 2068.7
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1336.1
         }
       ]
     },
@@ -20551,10 +19666,10 @@
     "1d42932b5209ca71": {
       "endpoint": "13.143.137.15:31010",
       "first_seen_at": "2026-12-05T18:10:00Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-05T18:10:00Z",
@@ -20580,6 +19695,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1049.6
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -20661,10 +19781,10 @@
     "03ad4ffd7f1e2188": {
       "endpoint": "13.143.137.15:31001",
       "first_seen_at": "2026-12-05T18:10:00Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-05T18:10:00Z",
@@ -20690,21 +19810,31 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1250.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "9fcd7ea3023eaba0": {
       "endpoint": "37.252.23.227:25566",
       "first_seen_at": "2026-12-05T18:10:00Z",
-      "last_seen_at": "2026-12-05T18:10:00Z",
-      "last_success_at": null,
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-05T18:10:00Z",
-      "last_status": "tls_handshake",
+      "last_status": "ok",
       "history": [
         {
           "ts": "2026-12-05T18:10:00Z",
           "ok": false,
           "reason": "tls_handshake"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 855.5
         }
       ]
     },
@@ -20771,10 +19901,10 @@
     "0841e989e387f8c9": {
       "endpoint": "13.143.137.15:31004",
       "first_seen_at": "2026-12-05T18:10:00Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-05T18:10:00Z",
@@ -20800,16 +19930,21 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1589.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "3d7179738cfa35b1": {
       "endpoint": "13.143.137.15:31011",
       "first_seen_at": "2026-12-05T18:10:00Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-05T18:10:00Z",
@@ -20835,6 +19970,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 900.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -21126,10 +20266,10 @@
     "65fda4201f43f474": {
       "endpoint": "91.215.41.72:443",
       "first_seen_at": "2026-12-06T00:14:16Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "recv_error",
       "history": [
         {
           "ts": "2026-12-06T00:14:16Z",
@@ -21150,6 +20290,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 725.6
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "recv_error"
         }
       ]
     },
@@ -21486,15 +20631,20 @@
     "c2724131bc59765c": {
       "endpoint": "201.34.159.9:31005",
       "first_seen_at": "2026-12-06T00:14:16Z",
-      "last_seen_at": "2026-12-06T00:14:16Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-06T00:14:16Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-06T00:14:16Z",
           "ok": true,
           "latency_ms": 2070.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -21636,9 +20786,9 @@
     "bd2d2b4e4a4f2a74": {
       "endpoint": "66.90.92.138:443",
       "first_seen_at": "2026-12-06T00:14:16Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -21653,6 +20803,11 @@
         },
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -21841,8 +20996,8 @@
     "557303010406be27": {
       "endpoint": "155.212.190.83:443",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-06T17:59:21Z",
       "last_status": "ok",
       "history": [
@@ -21860,6 +21015,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 926.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 2119.0
         }
       ]
     },
@@ -21881,10 +21041,10 @@
     "3d5cf72e1109b799": {
       "endpoint": "13.143.137.15:31001",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-06T07:48:27Z",
@@ -21900,16 +21060,21 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1157.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "45038a98e3f9a7b4": {
       "endpoint": "13.143.137.15:31503",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": "2026-12-06T17:59:21Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-06T07:48:27Z",
@@ -21925,6 +21090,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1138.4
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -22036,9 +21206,9 @@
     "4e0cf9d9105586a0": {
       "endpoint": "66.90.92.138:443",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -22053,6 +21223,11 @@
         },
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -22061,9 +21236,9 @@
     "39cfcd73f8ccee61": {
       "endpoint": "66.90.92.138:443",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
@@ -22078,6 +21253,11 @@
         },
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -22126,8 +21306,8 @@
     "8fa051fabb3f2877": {
       "endpoint": "155.212.190.83:443",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": "2026-12-06T17:59:21Z",
       "last_status": "ok",
       "history": [
@@ -22145,14 +21325,19 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 918.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 899.8
         }
       ]
     },
     "821938b9ffe4ddf2": {
       "endpoint": "155.212.190.83:443",
       "first_seen_at": "2026-12-06T07:48:27Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -22170,6 +21355,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 928.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1919.5
         }
       ]
     },
@@ -22196,8 +21386,8 @@
     "455dac2e5f303f7c": {
       "endpoint": "109.120.188.1:443",
       "first_seen_at": "2026-12-06T17:59:21Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -22210,6 +21400,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1039.0
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 971.5
         }
       ]
     },
@@ -22286,8 +21481,8 @@
     "57ea5af4fe4ea5f8": {
       "endpoint": "188.225.32.127:443",
       "first_seen_at": "2026-12-06T17:59:21Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -22300,6 +21495,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 880.7
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 5058.2
         }
       ]
     },
@@ -22346,8 +21546,8 @@
     "a67a02e7c03abaf0": {
       "endpoint": "188.225.77.179:54002",
       "first_seen_at": "2026-12-06T17:59:21Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -22360,6 +21560,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1013.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 2795.8
         }
       ]
     },
@@ -22436,10 +21641,10 @@
     "0a4253378597241b": {
       "endpoint": "13.143.137.15:31001",
       "first_seen_at": "2026-12-06T17:59:21Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-06T17:59:21Z",
@@ -22450,6 +21655,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1165.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -22631,10 +21841,10 @@
     "b77192b0a479ac9d": {
       "endpoint": "ru-nltw1.wemakecode.ru:443",
       "first_seen_at": "2026-12-06T17:59:21Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-06T17:59:21Z",
@@ -22645,6 +21855,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 3435.2
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -22681,10 +21896,10 @@
     "4c45b0ac9f34fdc4": {
       "endpoint": "45.91.54.166:32813",
       "first_seen_at": "2026-12-06T17:59:21Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": "2026-12-06T17:59:21Z",
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-06T17:59:21Z",
@@ -22695,6 +21910,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1263.7
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
@@ -22731,13 +21951,18 @@
     "d0b490d04b59e847": {
       "endpoint": "178.176.128.203:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "tls_handshake"
         }
@@ -22821,8 +22046,8 @@
     "098033f1b6872b97": {
       "endpoint": "188.225.32.127:52588",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -22830,6 +22055,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 889.3
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1861.0
         }
       ]
     },
@@ -23406,13 +22636,18 @@
     "6cd05c7d67fe29c5": {
       "endpoint": "66.90.93.75:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -23421,13 +22656,18 @@
     "a97c31c4c11ed0f4": {
       "endpoint": "66.90.93.75:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -23676,8 +22916,8 @@
     "85d2db8b6dff0467": {
       "endpoint": "155.212.190.83:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -23685,19 +22925,29 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 925.3
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 882.3
         }
       ]
     },
     "22af4fa2ff8e6a38": {
       "endpoint": "66.90.91.140:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -23706,15 +22956,20 @@
     "6c7e9a670c2f46c4": {
       "endpoint": "89.208.211.44:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1626.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -23736,15 +22991,20 @@
     "5aa1fd03036a81f0": {
       "endpoint": "89.208.211.44:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1637.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -23766,45 +23026,60 @@
     "996a3da935cbd10a": {
       "endpoint": "89.208.211.44:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 2788.1
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "2a9eee25df809162": {
       "endpoint": "89.208.211.44:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1605.3
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "8241ddf2965418c0": {
       "endpoint": "89.208.211.44:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 935.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -23826,15 +23101,20 @@
     "3e44d17f27dd59f5": {
       "endpoint": "89.208.211.44:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 2567.5
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
@@ -24021,30 +23301,40 @@
     "c93f47b1bab8d76a": {
       "endpoint": "45.151.30.168:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
-      "last_status": "tls_handshake",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": false,
           "reason": "tls_handshake"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
     "a557e392cc4d36d6": {
       "endpoint": "95.174.92.199:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 837.8
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
@@ -24066,13 +23356,18 @@
     "46dc766701891ebf": {
       "endpoint": "185.147.27.71:8443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -24096,13 +23391,18 @@
     "bb55e8b7ec94d142": {
       "endpoint": "45.91.54.166:32813",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": null,
-      "last_failure_at": "2026-12-07T00:22:56Z",
+      "last_failure_at": "2026-12-07T13:46:23Z",
       "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -24141,23 +23441,28 @@
     "5ae04e94205945cd": {
       "endpoint": "yellow-2hmq5ehr3ievlnabv8l2.concept7.ru:41443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
       "last_success_at": "2026-12-07T00:22:56Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
       "history": [
         {
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1171.9
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
     "a04845b7ffa09c6f": {
       "endpoint": "72.56.234.206:443",
       "first_seen_at": "2026-12-07T00:22:56Z",
-      "last_seen_at": "2026-12-07T00:22:56Z",
-      "last_success_at": "2026-12-07T00:22:56Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
@@ -24165,6 +23470,11 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 941.6
+        },
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 843.0
         }
       ]
     },
@@ -24225,6 +23535,756 @@
           "ts": "2026-12-07T00:22:56Z",
           "ok": true,
           "latency_ms": 1040.2
+        }
+      ]
+    },
+    "b39642ae078c265d": {
+      "endpoint": "46.182.24.234:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 3242.9
+        }
+      ]
+    },
+    "beceb5bcd4f3bb55": {
+      "endpoint": "188.225.37.165:8444",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 2523.1
+        }
+      ]
+    },
+    "f0c35e4e6cd59495": {
+      "endpoint": "188.225.37.165:8444",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 4287.3
+        }
+      ]
+    },
+    "463f70df09fd247e": {
+      "endpoint": "188.225.37.165:8444",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 2226.2
+        }
+      ]
+    },
+    "9e88a71a0e8e14b3": {
+      "endpoint": "95.129.236.76:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "4772cc39559ee7e5": {
+      "endpoint": "91.215.41.72:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 4043.7
+        }
+      ]
+    },
+    "041a8a1fba0dc916": {
+      "endpoint": "185.134.203.106:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 607.0
+        }
+      ]
+    },
+    "ecaf38ff89faedfe": {
+      "endpoint": "kx7.pythonmakemigreat.wiki:8443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "6802a3a01c20424f": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "3200668f4d3791ae": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "c79aedeb787ca659": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "41fd687d69ebb15f": {
+      "endpoint": "bdc5a0t.lt1.h1clayd.click:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "c9e38af0cc1a5d52": {
+      "endpoint": "5.42.126.25:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "598b14e295e618a2": {
+      "endpoint": "109.248.239.34:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "3087b0e59cb1a76a": {
+      "endpoint": "nl.alpheratzz.org:8443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 671.9
+        }
+      ]
+    },
+    "f7c5ca18a2d17641": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "0adfef8048f1cce7": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "5d895c955ad87e98": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "bd20a97b6eb4bad8": {
+      "endpoint": "td.vmagnum.win:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "4af36984dc305190": {
+      "endpoint": "5.45.82.23:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1389.6
+        }
+      ]
+    },
+    "b4d41907b62f0d5e": {
+      "endpoint": "138.16.128.187:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "1429edc2dec066c1": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "bfd9a54897a26a79": {
+      "endpoint": "79.137.174.211:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 4331.7
+        }
+      ]
+    },
+    "ec1aa350d401fcb6": {
+      "endpoint": "app.streamru29.net:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 5842.1
+        }
+      ]
+    },
+    "06f0541e5c4847a2": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "16a6c033846cb0b4": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "83a77ee398351064": {
+      "endpoint": "89.208.211.44:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "bd14e0057bddc101": {
+      "endpoint": "46.243.233.82:41443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "cfc4c69466f42afa": {
+      "endpoint": "136.234.9.5:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "9e6de2a49d9a5e49": {
+      "endpoint": "188.225.73.25:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "04cd57b47dbed594": {
+      "endpoint": "api.setevoypriliv.cc:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "aae65ff59a89376e": {
+      "endpoint": "82.202.138.16:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "9e8829173cb5a5d0": {
+      "endpoint": "37.252.23.227:25566",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 1185.8
+        }
+      ]
+    },
+    "d83d62d4f5332dad": {
+      "endpoint": "72.56.243.30:25566",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 910.7
+        }
+      ]
+    },
+    "c57f40a4bd359554": {
+      "endpoint": "188.225.34.40:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "21e1140a968759e2": {
+      "endpoint": "45.151.182.221:35813",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "bb5e25dfbbb081b2": {
+      "endpoint": "drive-spain.peregrine-sub.net:25661",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "7f5d16f11c611a68": {
+      "endpoint": "185.246.116.203:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "75a522012a71c0fd": {
+      "endpoint": "171.22.134.252:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "tls_handshake",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        }
+      ]
+    },
+    "6e04166d7988905c": {
+      "endpoint": "168.113.142.110:444",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": "2026-12-07T13:46:23Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": true,
+          "latency_ms": 5017.6
+        }
+      ]
+    },
+    "4ad94a9c0c55536e": {
+      "endpoint": "185.254.189.85:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "3248bbdcef305e76": {
+      "endpoint": "66.90.91.140:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "18fe50beeba47801": {
+      "endpoint": "66.90.93.75:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "8e582cab08e03c8a": {
+      "endpoint": "45.151.137.77:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "93887d93dfeb13c9": {
+      "endpoint": "8bdc5dx.nl16.safetunn.shop:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "143ce7252e59aeb0": {
+      "endpoint": "178.130.133.187:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "4cfa2e9e09b2a359": {
+      "endpoint": "178.130.133.71:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "e359bcb9a4b87a69": {
+      "endpoint": "185.220.34.155:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "2f398005861ee5c2": {
+      "endpoint": "185.220.34.85:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
+        }
+      ]
+    },
+    "8e01f6e34b96a67b": {
+      "endpoint": "45.142.208.49:443",
+      "first_seen_at": "2026-12-07T13:46:23Z",
+      "last_seen_at": "2026-12-07T13:46:23Z",
+      "last_success_at": null,
+      "last_failure_at": "2026-12-07T13:46:23Z",
+      "last_status": "timeout",
+      "history": [
+        {
+          "ts": "2026-12-07T13:46:23Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     }
