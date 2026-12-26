@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26 17:44 UTC",
-  "updated_at_msk": "2026-12-26 20:44 МСК",
-  "announce": "Последняя проверка: 2026-12-26 20:44 МСК",
+  "updated_at": "2026-12-26 21:59 UTC",
+  "updated_at_msk": "2026-12-27 00:59 МСК",
+  "announce": "Последняя проверка: 2026-12-27 00:59 МСК",
   "check_mode": "xray",
   "downloads": {
     "full": "https://cdn.jsdelivr.net/gh/lilyungcykamane/vless-checker/good.txt",
@@ -11,7 +11,7 @@
   },
   "ranking": {
     "mode": "stability+source_weight",
-    "tracked_keys": 185,
+    "tracked_keys": 182,
     "history_window": 96,
     "min_observations": 6,
     "min_availability_pct": 80.0,
@@ -33,12 +33,12 @@
     "igareck_white_cidr_all": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
       "weight": 10,
-      "total": 10
+      "total": 0
     },
     "igareck_white_cidr_checked": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
       "weight": 10,
-      "total": 5
+      "total": 0
     },
     "igareck_white_sni_all": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt",
@@ -48,11 +48,11 @@
     "igareck_white_reality_mobile": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
       "weight": 10,
-      "total": 10
+      "total": 0
     },
     "combined": {
-      "fetched": 63,
-      "unique": 12
+      "fetched": 38,
+      "unique": 10
     }
   },
   "transport_counts": {
@@ -63,22 +63,21 @@
     "Netherlands": 2
   },
   "totals": {
-    "unique": 12,
-    "eligible": 8,
+    "unique": 10,
+    "eligible": 6,
     "working": 5,
     "top100": 5,
     "top50": 5,
     "top15": 5,
     "unsupported": 4,
-    "failed": 3,
+    "failed": 1,
     "stable_candidates": 5
   },
   "unsupported_reasons": {
     "unroutable_host": 4
   },
   "failed_reasons": {
-    "timeout": 2,
-    "tls_handshake": 1
+    "timeout": 1
   },
   "top100": [
     {
@@ -93,11 +92,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 54.0,
-      "median_latency_ms": 247.1,
+      "latency_ms": 305.9,
+      "median_latency_ms": 247.7,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -112,7 +111,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 628.2,
+      "latency_ms": 344.2,
       "median_latency_ms": 470.0,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -131,7 +130,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 629.0,
+      "latency_ms": 370.6,
       "median_latency_ms": 475.4,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -150,11 +149,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.8,
-      "latency_ms": 368.5,
-      "median_latency_ms": 269.8,
+      "latency_ms": 33.7,
+      "median_latency_ms": 268.5,
       "availability_pct": 96.8,
-      "success_streak": 34,
-      "observations": 93,
+      "success_streak": 35,
+      "observations": 94,
       "stable_qualified": true
     },
     {
@@ -168,12 +167,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 202.5,
-      "latency_ms": 10984.6,
-      "median_latency_ms": 1569.3,
-      "availability_pct": 90.5,
-      "success_streak": 11,
-      "observations": 95,
+      "score": 204.6,
+      "latency_ms": 677.2,
+      "median_latency_ms": 1529.3,
+      "availability_pct": 90.6,
+      "success_streak": 12,
+      "observations": 96,
       "stable_qualified": true
     }
   ],
@@ -190,11 +189,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 54.0,
-      "median_latency_ms": 247.1,
+      "latency_ms": 305.9,
+      "median_latency_ms": 247.7,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -209,7 +208,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 628.2,
+      "latency_ms": 344.2,
       "median_latency_ms": 470.0,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -228,7 +227,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 629.0,
+      "latency_ms": 370.6,
       "median_latency_ms": 475.4,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -247,11 +246,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.8,
-      "latency_ms": 368.5,
-      "median_latency_ms": 269.8,
+      "latency_ms": 33.7,
+      "median_latency_ms": 268.5,
       "availability_pct": 96.8,
-      "success_streak": 34,
-      "observations": 93,
+      "success_streak": 35,
+      "observations": 94,
       "stable_qualified": true
     },
     {
@@ -265,12 +264,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 202.5,
-      "latency_ms": 10984.6,
-      "median_latency_ms": 1569.3,
-      "availability_pct": 90.5,
-      "success_streak": 11,
-      "observations": 95,
+      "score": 204.6,
+      "latency_ms": 677.2,
+      "median_latency_ms": 1529.3,
+      "availability_pct": 90.6,
+      "success_streak": 12,
+      "observations": 96,
       "stable_qualified": true
     }
   ],
@@ -287,11 +286,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 54.0,
-      "median_latency_ms": 247.1,
+      "latency_ms": 305.9,
+      "median_latency_ms": 247.7,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -306,7 +305,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 628.2,
+      "latency_ms": 344.2,
       "median_latency_ms": 470.0,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -325,7 +324,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 629.0,
+      "latency_ms": 370.6,
       "median_latency_ms": 475.4,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -344,11 +343,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.8,
-      "latency_ms": 368.5,
-      "median_latency_ms": 269.8,
+      "latency_ms": 33.7,
+      "median_latency_ms": 268.5,
       "availability_pct": 96.8,
-      "success_streak": 34,
-      "observations": 93,
+      "success_streak": 35,
+      "observations": 94,
       "stable_qualified": true
     },
     {
@@ -362,12 +361,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 202.5,
-      "latency_ms": 10984.6,
-      "median_latency_ms": 1569.3,
-      "availability_pct": 90.5,
-      "success_streak": 11,
-      "observations": 95,
+      "score": 204.6,
+      "latency_ms": 677.2,
+      "median_latency_ms": 1529.3,
+      "availability_pct": 90.6,
+      "success_streak": 12,
+      "observations": 96,
       "stable_qualified": true
     }
   ]
