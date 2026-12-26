@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 18:48 UTC",
-  "updated_at_msk": "2026-12-25 21:48 МСК",
-  "announce": "Последняя проверка: 2026-12-25 21:48 МСК",
+  "updated_at": "2026-12-26 01:18 UTC",
+  "updated_at_msk": "2026-12-26 04:18 МСК",
+  "announce": "Последняя проверка: 2026-12-26 04:18 МСК",
   "check_mode": "xray",
   "downloads": {
     "full": "https://cdn.jsdelivr.net/gh/lilyungcykamane/vless-checker/good.txt",
@@ -11,7 +11,7 @@
   },
   "ranking": {
     "mode": "stability+source_weight",
-    "tracked_keys": 192,
+    "tracked_keys": 196,
     "history_window": 96,
     "min_observations": 6,
     "min_availability_pct": 80.0,
@@ -23,22 +23,22 @@
     "zieng2_universal": {
       "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
       "weight": 30,
-      "total": 29
+      "total": 30
     },
     "zieng2_lite": {
       "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_lite.txt",
       "weight": 30,
-      "total": 33
+      "total": 34
     },
     "igareck_white_cidr_all": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
       "weight": 10,
-      "total": 10
+      "total": 30
     },
     "igareck_white_cidr_checked": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
       "weight": 10,
-      "total": 0
+      "total": 15
     },
     "igareck_white_sni_all": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt",
@@ -48,11 +48,11 @@
     "igareck_white_reality_mobile": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
       "weight": 10,
-      "total": 10
+      "total": 25
     },
     "combined": {
-      "fetched": 82,
-      "unique": 17
+      "fetched": 134,
+      "unique": 20
     }
   },
   "transport_counts": {
@@ -65,23 +65,24 @@
     "United Kingdom": 1
   },
   "totals": {
-    "unique": 17,
-    "eligible": 9,
+    "unique": 20,
+    "eligible": 14,
     "working": 8,
     "top100": 8,
     "top50": 8,
     "top15": 8,
-    "unsupported": 8,
-    "failed": 1,
+    "unsupported": 6,
+    "failed": 6,
     "stable_candidates": 5
   },
   "unsupported_reasons": {
-    "transport_ws": 1,
-    "transport_grpc": 3,
-    "unroutable_host": 4
+    "transport_grpc": 1,
+    "unroutable_host": 4,
+    "transport_ws": 1
   },
   "failed_reasons": {
-    "timeout": 1
+    "tls_handshake": 4,
+    "timeout": 2
   },
   "top100": [
     {
@@ -96,11 +97,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 231.4,
-      "median_latency_ms": 247.7,
+      "latency_ms": 232.3,
+      "median_latency_ms": 247.1,
       "availability_pct": 100.0,
-      "success_streak": 91,
-      "observations": 91,
+      "success_streak": 92,
+      "observations": 92,
       "stable_qualified": true
     },
     {
@@ -115,11 +116,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 468.1,
-      "median_latency_ms": 470.0,
+      "latency_ms": 450.1,
+      "median_latency_ms": 468.1,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -134,11 +135,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 439.6,
-      "median_latency_ms": 473.1,
+      "latency_ms": 1023.8,
+      "median_latency_ms": 473.9,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -153,11 +154,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.7,
-      "latency_ms": 133.3,
-      "median_latency_ms": 269.8,
+      "latency_ms": 128.9,
+      "median_latency_ms": 268.5,
       "availability_pct": 96.7,
-      "success_streak": 32,
-      "observations": 91,
+      "success_streak": 33,
+      "observations": 92,
       "stable_qualified": true
     },
     {
@@ -171,12 +172,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 196.2,
-      "latency_ms": 5486.5,
-      "median_latency_ms": 1529.3,
-      "availability_pct": 90.2,
-      "success_streak": 8,
-      "observations": 92,
+      "score": 198.3,
+      "latency_ms": 3554.7,
+      "median_latency_ms": 1569.3,
+      "availability_pct": 90.3,
+      "success_streak": 9,
+      "observations": 93,
       "stable_qualified": true
     },
     {
@@ -190,12 +191,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 138.0,
-      "latency_ms": 3380.3,
-      "median_latency_ms": 4339.6,
+      "score": 140.0,
+      "latency_ms": 5722.1,
+      "median_latency_ms": 5299.0,
       "availability_pct": 100.0,
-      "success_streak": 4,
-      "observations": 4,
+      "success_streak": 5,
+      "observations": 5,
       "stable_qualified": false
     },
     {
@@ -209,12 +210,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 138.0,
-      "latency_ms": 9035.1,
-      "median_latency_ms": 6747.5,
+      "score": 140.0,
+      "latency_ms": 6853.9,
+      "median_latency_ms": 6853.9,
       "availability_pct": 100.0,
-      "success_streak": 4,
-      "observations": 4,
+      "success_streak": 5,
+      "observations": 5,
       "stable_qualified": false
     },
     {
@@ -228,12 +229,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 132.0,
-      "latency_ms": 941.4,
-      "median_latency_ms": 941.4,
+      "score": 134.0,
+      "latency_ms": 1063.8,
+      "median_latency_ms": 1002.6,
       "availability_pct": 100.0,
-      "success_streak": 1,
-      "observations": 1,
+      "success_streak": 2,
+      "observations": 2,
       "stable_qualified": false
     }
   ],
@@ -250,11 +251,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 231.4,
-      "median_latency_ms": 247.7,
+      "latency_ms": 232.3,
+      "median_latency_ms": 247.1,
       "availability_pct": 100.0,
-      "success_streak": 91,
-      "observations": 91,
+      "success_streak": 92,
+      "observations": 92,
       "stable_qualified": true
     },
     {
@@ -269,11 +270,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 468.1,
-      "median_latency_ms": 470.0,
+      "latency_ms": 450.1,
+      "median_latency_ms": 468.1,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -288,11 +289,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 439.6,
-      "median_latency_ms": 473.1,
+      "latency_ms": 1023.8,
+      "median_latency_ms": 473.9,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -307,11 +308,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.7,
-      "latency_ms": 133.3,
-      "median_latency_ms": 269.8,
+      "latency_ms": 128.9,
+      "median_latency_ms": 268.5,
       "availability_pct": 96.7,
-      "success_streak": 32,
-      "observations": 91,
+      "success_streak": 33,
+      "observations": 92,
       "stable_qualified": true
     },
     {
@@ -325,12 +326,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 196.2,
-      "latency_ms": 5486.5,
-      "median_latency_ms": 1529.3,
-      "availability_pct": 90.2,
-      "success_streak": 8,
-      "observations": 92,
+      "score": 198.3,
+      "latency_ms": 3554.7,
+      "median_latency_ms": 1569.3,
+      "availability_pct": 90.3,
+      "success_streak": 9,
+      "observations": 93,
       "stable_qualified": true
     },
     {
@@ -344,12 +345,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 138.0,
-      "latency_ms": 3380.3,
-      "median_latency_ms": 4339.6,
+      "score": 140.0,
+      "latency_ms": 5722.1,
+      "median_latency_ms": 5299.0,
       "availability_pct": 100.0,
-      "success_streak": 4,
-      "observations": 4,
+      "success_streak": 5,
+      "observations": 5,
       "stable_qualified": false
     },
     {
@@ -363,12 +364,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 138.0,
-      "latency_ms": 9035.1,
-      "median_latency_ms": 6747.5,
+      "score": 140.0,
+      "latency_ms": 6853.9,
+      "median_latency_ms": 6853.9,
       "availability_pct": 100.0,
-      "success_streak": 4,
-      "observations": 4,
+      "success_streak": 5,
+      "observations": 5,
       "stable_qualified": false
     },
     {
@@ -382,12 +383,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 132.0,
-      "latency_ms": 941.4,
-      "median_latency_ms": 941.4,
+      "score": 134.0,
+      "latency_ms": 1063.8,
+      "median_latency_ms": 1002.6,
       "availability_pct": 100.0,
-      "success_streak": 1,
-      "observations": 1,
+      "success_streak": 2,
+      "observations": 2,
       "stable_qualified": false
     }
   ],
@@ -404,11 +405,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 231.4,
-      "median_latency_ms": 247.7,
+      "latency_ms": 232.3,
+      "median_latency_ms": 247.1,
       "availability_pct": 100.0,
-      "success_streak": 91,
-      "observations": 91,
+      "success_streak": 92,
+      "observations": 92,
       "stable_qualified": true
     },
     {
@@ -423,11 +424,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 468.1,
-      "median_latency_ms": 470.0,
+      "latency_ms": 450.1,
+      "median_latency_ms": 468.1,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -442,11 +443,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 439.6,
-      "median_latency_ms": 473.1,
+      "latency_ms": 1023.8,
+      "median_latency_ms": 473.9,
       "availability_pct": 100.0,
-      "success_streak": 94,
-      "observations": 94,
+      "success_streak": 95,
+      "observations": 95,
       "stable_qualified": true
     },
     {
@@ -461,11 +462,11 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.7,
-      "latency_ms": 133.3,
-      "median_latency_ms": 269.8,
+      "latency_ms": 128.9,
+      "median_latency_ms": 268.5,
       "availability_pct": 96.7,
-      "success_streak": 32,
-      "observations": 91,
+      "success_streak": 33,
+      "observations": 92,
       "stable_qualified": true
     },
     {
@@ -479,12 +480,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 196.2,
-      "latency_ms": 5486.5,
-      "median_latency_ms": 1529.3,
-      "availability_pct": 90.2,
-      "success_streak": 8,
-      "observations": 92,
+      "score": 198.3,
+      "latency_ms": 3554.7,
+      "median_latency_ms": 1569.3,
+      "availability_pct": 90.3,
+      "success_streak": 9,
+      "observations": 93,
       "stable_qualified": true
     },
     {
@@ -498,12 +499,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 138.0,
-      "latency_ms": 3380.3,
-      "median_latency_ms": 4339.6,
+      "score": 140.0,
+      "latency_ms": 5722.1,
+      "median_latency_ms": 5299.0,
       "availability_pct": 100.0,
-      "success_streak": 4,
-      "observations": 4,
+      "success_streak": 5,
+      "observations": 5,
       "stable_qualified": false
     },
     {
@@ -517,12 +518,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 138.0,
-      "latency_ms": 9035.1,
-      "median_latency_ms": 6747.5,
+      "score": 140.0,
+      "latency_ms": 6853.9,
+      "median_latency_ms": 6853.9,
       "availability_pct": 100.0,
-      "success_streak": 4,
-      "observations": 4,
+      "success_streak": 5,
+      "observations": 5,
       "stable_qualified": false
     },
     {
@@ -536,12 +537,12 @@
       "transport": "raw",
       "security": "reality",
       "source": "zieng2_universal",
-      "score": 132.0,
-      "latency_ms": 941.4,
-      "median_latency_ms": 941.4,
+      "score": 134.0,
+      "latency_ms": 1063.8,
+      "median_latency_ms": 1002.6,
       "availability_pct": 100.0,
-      "success_streak": 1,
-      "observations": 1,
+      "success_streak": 2,
+      "observations": 2,
       "stable_qualified": false
     }
   ]
