@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27 13:32 UTC",
-  "updated_at_msk": "2026-12-27 16:32 МСК",
-  "announce": "Последняя проверка: 2026-12-27 16:32 МСК",
+  "updated_at": "2026-12-27 19:52 UTC",
+  "updated_at_msk": "2026-12-27 22:52 МСК",
+  "announce": "Последняя проверка: 2026-12-27 22:52 МСК",
   "check_mode": "xray",
   "downloads": {
     "full": "https://cdn.jsdelivr.net/gh/lilyungcykamane/vless-checker/good.txt",
@@ -11,7 +11,7 @@
   },
   "ranking": {
     "mode": "stability+source_weight",
-    "tracked_keys": 162,
+    "tracked_keys": 161,
     "history_window": 96,
     "min_observations": 6,
     "min_availability_pct": 80.0,
@@ -23,17 +23,17 @@
     "zieng2_universal": {
       "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
       "weight": 30,
-      "total": 19
+      "total": 22
     },
     "zieng2_lite": {
       "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_lite.txt",
       "weight": 30,
-      "total": 23
+      "total": 26
     },
     "igareck_white_cidr_all": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
       "weight": 10,
-      "total": 50
+      "total": 15
     },
     "igareck_white_cidr_checked": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
@@ -43,44 +43,43 @@
     "igareck_white_sni_all": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt",
       "weight": 10,
-      "total": 5
+      "total": 0
     },
     "igareck_white_reality_mobile": {
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
       "weight": 10,
-      "total": 45
+      "total": 10
     },
     "combined": {
-      "fetched": 142,
-      "unique": 22
+      "fetched": 73,
+      "unique": 16
     }
   },
   "transport_counts": {
-    "raw+reality": 4
+    "raw+reality": 5
   },
   "country_counts": {
-    "United States": 2,
+    "United States": 3,
     "Netherlands": 2
   },
   "totals": {
-    "unique": 22,
-    "eligible": 10,
-    "working": 4,
-    "top100": 4,
-    "top50": 4,
-    "top15": 4,
-    "unsupported": 12,
-    "failed": 6,
+    "unique": 16,
+    "eligible": 9,
+    "working": 5,
+    "top100": 5,
+    "top50": 5,
+    "top15": 5,
+    "unsupported": 7,
+    "failed": 4,
     "stable_candidates": 4
   },
   "unsupported_reasons": {
-    "transport_grpc": 7,
-    "unroutable_host": 4,
-    "transport_ws": 1
+    "transport_ws": 2,
+    "transport_grpc": 1,
+    "unroutable_host": 4
   },
   "failed_reasons": {
-    "tls_handshake": 4,
-    "timeout": 2
+    "timeout": 4
   },
   "top100": [
     {
@@ -95,7 +94,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 289.0,
+      "latency_ms": 323.1,
       "median_latency_ms": 250.0,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -114,7 +113,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 345.6,
+      "latency_ms": 378.0,
       "median_latency_ms": 467.7,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -133,7 +132,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 354.2,
+      "latency_ms": 365.3,
       "median_latency_ms": 473.1,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -152,12 +151,31 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.9,
-      "latency_ms": 56.7,
+      "latency_ms": 49.8,
       "median_latency_ms": 246.2,
       "availability_pct": 96.9,
-      "success_streak": 37,
+      "success_streak": 38,
       "observations": 96,
       "stable_qualified": true
+    },
+    {
+      "rank": 5,
+      "key": "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&type=raw&security=reality&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&sid=896f52ba2cfca903&sni=www.cloudflare.com&fp=qq&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%2303",
+      "name": "🇺🇸 United States #03",
+      "host": "47.251.108.158",
+      "port": 443,
+      "country": "United States",
+      "flag": "🇺🇸",
+      "transport": "raw",
+      "security": "reality",
+      "source": "zieng2_universal",
+      "score": 121.6,
+      "latency_ms": 7826.6,
+      "median_latency_ms": 1672.2,
+      "availability_pct": 89.6,
+      "success_streak": 1,
+      "observations": 96,
+      "stable_qualified": false
     }
   ],
   "top50": [
@@ -173,7 +191,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 289.0,
+      "latency_ms": 323.1,
       "median_latency_ms": 250.0,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -192,7 +210,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 345.6,
+      "latency_ms": 378.0,
       "median_latency_ms": 467.7,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -211,7 +229,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 354.2,
+      "latency_ms": 365.3,
       "median_latency_ms": 473.1,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -230,12 +248,31 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.9,
-      "latency_ms": 56.7,
+      "latency_ms": 49.8,
       "median_latency_ms": 246.2,
       "availability_pct": 96.9,
-      "success_streak": 37,
+      "success_streak": 38,
       "observations": 96,
       "stable_qualified": true
+    },
+    {
+      "rank": 5,
+      "key": "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&type=raw&security=reality&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&sid=896f52ba2cfca903&sni=www.cloudflare.com&fp=qq&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%2303",
+      "name": "🇺🇸 United States #03",
+      "host": "47.251.108.158",
+      "port": 443,
+      "country": "United States",
+      "flag": "🇺🇸",
+      "transport": "raw",
+      "security": "reality",
+      "source": "zieng2_universal",
+      "score": 121.6,
+      "latency_ms": 7826.6,
+      "median_latency_ms": 1672.2,
+      "availability_pct": 89.6,
+      "success_streak": 1,
+      "observations": 96,
+      "stable_qualified": false
     }
   ],
   "top15": [
@@ -251,7 +288,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 289.0,
+      "latency_ms": 323.1,
       "median_latency_ms": 250.0,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -270,7 +307,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 345.6,
+      "latency_ms": 378.0,
       "median_latency_ms": 467.7,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -289,7 +326,7 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 214.0,
-      "latency_ms": 354.2,
+      "latency_ms": 365.3,
       "median_latency_ms": 473.1,
       "availability_pct": 100.0,
       "success_streak": 96,
@@ -308,12 +345,31 @@
       "security": "reality",
       "source": "zieng2_universal",
       "score": 210.9,
-      "latency_ms": 56.7,
+      "latency_ms": 49.8,
       "median_latency_ms": 246.2,
       "availability_pct": 96.9,
-      "success_streak": 37,
+      "success_streak": 38,
       "observations": 96,
       "stable_qualified": true
+    },
+    {
+      "rank": 5,
+      "key": "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&type=raw&security=reality&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&sid=896f52ba2cfca903&sni=www.cloudflare.com&fp=qq&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%2303",
+      "name": "🇺🇸 United States #03",
+      "host": "47.251.108.158",
+      "port": 443,
+      "country": "United States",
+      "flag": "🇺🇸",
+      "transport": "raw",
+      "security": "reality",
+      "source": "zieng2_universal",
+      "score": 121.6,
+      "latency_ms": 7826.6,
+      "median_latency_ms": 1672.2,
+      "availability_pct": 89.6,
+      "success_streak": 1,
+      "observations": 96,
+      "stable_qualified": false
     }
   ]
 }
