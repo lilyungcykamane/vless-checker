@@ -1,21 +1,16 @@
 {
   "schema_version": 2,
   "window_size": 96,
-  "updated_at": "2027-01-01T17:34:14Z",
+  "updated_at": "2027-01-01T23:50:07Z",
   "items": {
     "9e0346a68fd4b41e": {
       "endpoint": "51.158.206.34:23576",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2027-01-01T17:34:14Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
       "last_success_at": "2027-01-01T17:34:14Z",
-      "last_failure_at": null,
-      "last_status": "ok",
+      "last_failure_at": "2027-01-01T23:50:07Z",
+      "last_status": "timeout",
       "history": [
-        {
-          "ts": "2026-11-23T13:05:11Z",
-          "ok": true,
-          "latency_ms": 370.6
-        },
         {
           "ts": "2026-11-24T02:18:03Z",
           "ok": true,
@@ -490,22 +485,22 @@
           "ts": "2027-01-01T17:34:14Z",
           "ok": true,
           "latency_ms": 7917.9
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
+          "ok": false,
+          "reason": "timeout"
         }
       ]
     },
     "6056ef82b219d474": {
       "endpoint": "51.158.206.26:23576",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2027-01-01T17:34:14Z",
-      "last_success_at": "2027-01-01T17:34:14Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
+      "last_success_at": "2027-01-01T23:50:07Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
-        {
-          "ts": "2026-11-23T13:05:11Z",
-          "ok": true,
-          "latency_ms": 379.8
-        },
         {
           "ts": "2026-11-24T02:18:03Z",
           "ok": true,
@@ -980,22 +975,22 @@
           "ts": "2027-01-01T17:34:14Z",
           "ok": true,
           "latency_ms": 345.2
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
+          "ok": true,
+          "latency_ms": 590.0
         }
       ]
     },
     "220ebab0770ebc97": {
       "endpoint": "47.253.226.114:443",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2027-01-01T07:09:33Z",
-      "last_success_at": "2027-01-01T07:09:33Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
+      "last_success_at": "2027-01-01T23:50:07Z",
       "last_failure_at": "2026-12-13T21:53:56Z",
       "last_status": "ok",
       "history": [
-        {
-          "ts": "2026-11-21T19:25:38Z",
-          "ok": true,
-          "latency_ms": 5777.3
-        },
         {
           "ts": "2026-11-22T01:24:42Z",
           "ok": true,
@@ -1470,22 +1465,22 @@
           "ts": "2027-01-01T07:09:33Z",
           "ok": true,
           "latency_ms": 144.3
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
+          "ok": true,
+          "latency_ms": 127.0
         }
       ]
     },
     "c4d1a0f03c9ed107": {
       "endpoint": "15.204.97.219:23576",
       "first_seen_at": "2026-11-16T23:12:42Z",
-      "last_seen_at": "2027-01-01T17:34:14Z",
-      "last_success_at": "2027-01-01T17:34:14Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
+      "last_success_at": "2027-01-01T23:50:07Z",
       "last_failure_at": null,
       "last_status": "ok",
       "history": [
-        {
-          "ts": "2026-11-23T13:05:11Z",
-          "ok": true,
-          "latency_ms": 310.4
-        },
         {
           "ts": "2026-11-24T02:18:03Z",
           "ok": true,
@@ -1960,6 +1955,11 @@
           "ts": "2027-01-01T17:34:14Z",
           "ok": true,
           "latency_ms": 290.7
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
+          "ok": true,
+          "latency_ms": 229.9
         }
       ]
     },
@@ -2456,9 +2456,9 @@
     "a0110f77891c9c89": {
       "endpoint": "5.178.85.33:443",
       "first_seen_at": "2026-12-19T19:09:55Z",
-      "last_seen_at": "2027-01-01T17:34:14Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
       "last_success_at": "2026-12-28T22:39:02Z",
-      "last_failure_at": "2027-01-01T17:34:14Z",
+      "last_failure_at": "2027-01-01T23:50:07Z",
       "last_status": "timeout",
       "history": [
         {
@@ -2638,6 +2638,11 @@
         },
         {
           "ts": "2027-01-01T17:34:14Z",
+          "ok": false,
+          "reason": "timeout"
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
           "ok": false,
           "reason": "timeout"
         }
@@ -4596,9 +4601,9 @@
     "45074ca418c71168": {
       "endpoint": "185.86.147.85:9443",
       "first_seen_at": "2026-12-30T23:44:12Z",
-      "last_seen_at": "2027-01-01T17:34:14Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
       "last_success_at": "2027-01-01T07:09:33Z",
-      "last_failure_at": "2027-01-01T17:34:14Z",
+      "last_failure_at": "2027-01-01T23:50:07Z",
       "last_status": "tls_handshake",
       "history": [
         {
@@ -4630,15 +4635,20 @@
           "ts": "2027-01-01T17:34:14Z",
           "ok": false,
           "reason": "tls_handshake"
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
+          "ok": false,
+          "reason": "tls_handshake"
         }
       ]
     },
     "3baffb6c227c0461": {
       "endpoint": "fsdfgdfgr3.whitenw.net:9443",
       "first_seen_at": "2026-12-31T06:42:46Z",
-      "last_seen_at": "2027-01-01T17:34:14Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
       "last_success_at": "2027-01-01T07:09:33Z",
-      "last_failure_at": "2027-01-01T17:34:14Z",
+      "last_failure_at": "2027-01-01T23:50:07Z",
       "last_status": "tls_handshake",
       "history": [
         {
@@ -4663,6 +4673,11 @@
         },
         {
           "ts": "2027-01-01T17:34:14Z",
+          "ok": false,
+          "reason": "tls_handshake"
+        },
+        {
+          "ts": "2027-01-01T23:50:07Z",
           "ok": false,
           "reason": "tls_handshake"
         }
@@ -5015,6 +5030,21 @@
           "ts": "2027-01-01T17:34:14Z",
           "ok": false,
           "reason": "tls_handshake"
+        }
+      ]
+    },
+    "4c93671262c01f01": {
+      "endpoint": "185.86.145.141:31312",
+      "first_seen_at": "2027-01-01T23:50:07Z",
+      "last_seen_at": "2027-01-01T23:50:07Z",
+      "last_success_at": "2027-01-01T23:50:07Z",
+      "last_failure_at": null,
+      "last_status": "ok",
+      "history": [
+        {
+          "ts": "2027-01-01T23:50:07Z",
+          "ok": true,
+          "latency_ms": 1043.2
         }
       ]
     }
